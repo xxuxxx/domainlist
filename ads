@@ -69,6 +69,7 @@ DOMAIN-SUFFIX,analyticsengine.s3.amazonaws.com
 DOMAIN-SUFFIX,analyticstransfer.taximaxim.ru
 DOMAIN-SUFFIX,anythinktech.com
 DOMAIN-SUFFIX,api-adservices.apple.com
+DOMAIN-SUFFIX,api.inappstory.ru
 DOMAIN-SUFFIX,api.mindbox.ru
 DOMAIN-SUFFIX,app-ads-services.com
 DOMAIN-SUFFIX,app-analytics-services.com
@@ -87,6 +88,7 @@ DOMAIN-SUFFIX,appsflyersdk.com
 DOMAIN-SUFFIX,appsgrowthpromo-pa.googleapis.com
 DOMAIN-SUFFIX,auction.unityads.unity3d.com
 DOMAIN-SUFFIX,baobab.market.yandex.ru
+DOMAIN-SUFFIX,banners-bt.wildberries.ru
 DOMAIN-SUFFIX,bidease.com
 DOMAIN-SUFFIX,books-analytics-events.apple.com
 DOMAIN-SUFFIX,branch.io
@@ -100,6 +102,7 @@ DOMAIN-SUFFIX,clck.yandex.ru
 DOMAIN-SUFFIX,clevertap-prod.com
 DOMAIN-SUFFIX,click.googleanalytics.com
 DOMAIN-SUFFIX,clickstream.sberbank.ru
+DOMAIN-SUFFIX,clickstream.goldapple.ru
 DOMAIN-SUFFIX,clickstream-proxy.api.2gis.com
 DOMAIN-SUFFIX,clienttracing-pa.googleapis.com
 DOMAIN-SUFFIX,cloudflareinsights.com
@@ -119,6 +122,7 @@ DOMAIN-SUFFIX,events.reddit.com
 DOMAIN-SUFFIX,events.redditmedia.com
 DOMAIN-SUFFIX,eventstream.dodopizza.com
 DOMAIN-SUFFIX,events-api.soundcloud.com
+DOMAIN-SUFFIX,event-dispatcher.api.2gis.com
 DOMAIN-SUFFIX,event-stream-api.magnit.ru
 DOMAIN-SUFFIX,extmaps-api.yandex.net
 DOMAIN-SUFFIX,ext.clickstream.sberbank.ru
@@ -145,7 +149,9 @@ DOMAIN-SUFFIX,log-stream.mvideo.ru
 DOMAIN-SUFFIX,log.byteoversea.com
 DOMAIN-SUFFIX,log.dzen.ru
 DOMAIN-SUFFIX,log.pinterest.com
+DOMAIN-SUFFIX,log.strm.yandex.ru
 DOMAIN-SUFFIX,logeu.xiaoyi.com
+DOMAIN-SUFFIX,logovo.strm.yandex.ru
 DOMAIN-SUFFIX,m.mradx.net
 DOMAIN-SUFFIX,mads-serve.magnit.ru
 DOMAIN-SUFFIX,mads-track.magnit.ru
@@ -181,6 +187,7 @@ DOMAIN-SUFFIX,mtgglobals.com
 DOMAIN-SUFFIX,myadx.net
 DOMAIN-SUFFIX,neon.click
 DOMAIN-SUFFIX,notes-analytics-events.apple.com
+DOMAIN-SUFFIX,nps.vl.ru
 DOMAIN-SUFFIX,obs.mts.ru
 DOMAIN-SUFFIX,observability.x5.ru
 DOMAIN-SUFFIX,offerwall.unity3d.com
@@ -189,6 +196,7 @@ DOMAIN-SUFFIX,ogads-pa.googleapis.com
 DOMAIN-SUFFIX,online-metrix.net
 DOMAIN-SUFFIX,openx.net
 DOMAIN-SUFFIX,oslogs.umeng.com
+DOMAIN-SUFFIX,otel-collector.lo.lenta.tech
 DOMAIN-SUFFIX,pangle.io
 DOMAIN-SUFFIX,pbssrv-centralevents.com
 DOMAIN-SUFFIX,pixel.adlooxtracking.ru
@@ -216,9 +224,11 @@ DOMAIN-SUFFIX,sentry.io
 DOMAIN-SUFFIX,sentry.ozon.ru
 DOMAIN-SUFFIX,sentry.x5.ru
 DOMAIN-SUFFIX,serving-sys.ru
+DOMAIN-SUFFIX,sentry-mobile.avito.ru
 DOMAIN-SUFFIX,stats.avito.ru
 DOMAIN-SUFFIX,stat.tildaapi.com
 DOMAIN-SUFFIX,supersentry.cdek.ru
+DOMAIN-SUFFIX,surveys.yandex.ru
 DOMAIN-SUFFIX,sync.otm-r.ru
 DOMAIN-SUFFIX,target.my.com
 DOMAIN-SUFFIX,target.vk.ru
@@ -239,6 +249,7 @@ DOMAIN-SUFFIX,tradplusad.com
 DOMAIN-SUFFIX,trk.pinterest.com
 DOMAIN-SUFFIX,uaas.yandex.ru
 DOMAIN-SUFFIX,us-click.aliexpress.com
+DOMAIN-SUFFIX,user-action-insight.api.2gis.ru
 DOMAIN-SUFFIX,uxfeedback.ru
 DOMAIN-SUFFIX,visor.sberbank.ru
 DOMAIN-SUFFIX,vk-analytics.ru
