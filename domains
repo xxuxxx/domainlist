@@ -38,11 +38,7 @@ DOMAIN-SUFFIX,crowdin.net
 DOMAIN-SUFFIX,checkip.amazonaws.com
 DOMAIN-SUFFIX,clientloop.space
 DOMAIN-KEYWORD,deepseek
-DOMAIN-KEYWORD,dodopizza
-DOMAIN-SUFFIX,dodobrands.io
-DOMAIN-SUFFIX,dodois.io
-DOMAIN-SUFFIX,dodois.com
-DOMAIN-SUFFIX,dodo.dev
+DOMAIN-KEYWORD,dodo
 DOMAIN-KEYWORD,drivee
 DOMAIN-SUFFIX,ecosoft.group
 DOMAIN-SUFFIX,edadeal.io
@@ -81,8 +77,7 @@ DOMAIN-KEYWORD,pinterest
 DOMAIN-SUFFIX,pinimg.com
 DOMAIN-SUFFIX,pin.it
 DOMAIN-SUFFIX,playerinfinite.com
-DOMAIN-SUFFIX,poizon.com
-DOMAIN-SUFFIX,poizonapp.com
+DOMAIN-KEYWORD,poizon
 DOMAIN-SUFFIX,pool.ntp.org
 DOMAIN-SUFFIX,pushwoosh.com
 DOMAIN-SUFFIX,redd.it
