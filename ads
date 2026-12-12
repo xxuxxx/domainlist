@@ -74,6 +74,7 @@ DOMAIN-SUFFIX,analytics.picsart.com
 DOMAIN-SUFFIX,analytics.s3.amazonaws.com
 DOMAIN-SUFFIX,analytics.tiktok.com
 DOMAIN-SUFFIX,analytics.us.tiktok.com
+DOMAIN-SUFFIX,analytics.utair.ru
 DOMAIN-SUFFIX,analytics.vk.com
 DOMAIN-SUFFIX,analytics.wildberries.ru
 DOMAIN-SUFFIX,analyticsengine.s3.amazonaws.com
@@ -150,6 +151,7 @@ DOMAIN-SUFFIX,googleadservices.com
 DOMAIN-SUFFIX,googlesyndication.com
 DOMAIN-SUFFIX,googletagmanager.com
 DOMAIN-SUFFIX,googletagservices.com
+DOMAIN-SUFFIX,hb.xoalt.com
 DOMAIN-SUFFIX,highlight.wildberries.ru
 DOMAIN-SUFFIX,hookspf.com
 DOMAIN-SUFFIX,hotjar.com
@@ -248,6 +250,7 @@ DOMAIN-SUFFIX,serving-sys.ru
 DOMAIN-SUFFIX,sentry-mobile.avito.ru
 DOMAIN-SUFFIX,statchecker.yandex.ru
 DOMAIN-SUFFIX,stats.avito.ru
+DOMAIN-SUFFIX,stat.adnexus.ru
 DOMAIN-SUFFIX,stats.dzen.ru
 DOMAIN-SUFFIX,stat.tildaapi.com
 DOMAIN-SUFFIX,supersentry.cdek.ru
