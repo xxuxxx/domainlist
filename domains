@@ -79,6 +79,7 @@ DOMAIN-SUFFIX,pin.it
 DOMAIN-SUFFIX,playerinfinite.com
 DOMAIN-KEYWORD,poizon
 DOMAIN-SUFFIX,pool.ntp.org
+DOMAIN-KEYWORD,pubg
 DOMAIN-SUFFIX,pushwoosh.com
 DOMAIN-SUFFIX,redd.it
 DOMAIN-KEYWORD,reddit
@@ -93,15 +94,12 @@ DOMAIN-SUFFIX,walletconnect.org
 DOMAIN-SUFFIX,worldota.net
 DOMAIN-SUFFIX,wsot2022.com
 DOMAIN-SUFFIX,xiaoyi.com
-DOMAIN-SUFFIX,pubg.com
 DOMAIN-SUFFIX,playbattlegrounds.com
 DOMAIN-SUFFIX,krafton.com
 DOMAIN-SUFFIX,battleye.com
 DOMAIN-SUFFIX,wellbia.com
 DOMAIN-SUFFIX,whoer.net
 DOMAIN-SUFFIX,uncheater.com
-DOMAIN-SUFFIX,pubgmobile.com
-DOMAIN-SUFFIX,gpubgm.com
 DOMAIN-SUFFIX,tencentgames.com
 DOMAIN-SUFFIX,intlgame.com
 DOMAIN-SUFFIX,qq.com
