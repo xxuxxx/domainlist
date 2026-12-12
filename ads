@@ -29,6 +29,7 @@ DOMAIN-SUFFIX,ads.pinterest.com
 DOMAIN-SUFFIX,ads.sber.ru
 DOMAIN-SUFFIX,ads.tiktok.com
 DOMAIN-SUFFIX,ads.viqeo.tv
+DOMAIN-SUFFIX,ads.vk.com
 DOMAIN-SUFFIX,ads.wildberries.ru
 DOMAIN-SUFFIX,ads.x5.ru
 DOMAIN-SUFFIX,ads.x5media.ru
@@ -55,11 +56,13 @@ DOMAIN-SUFFIX,advisor.api.2gis.ru
 DOMAIN-SUFFIX,af-ru2e2e.com
 DOMAIN-SUFFIX,aemetrics.aliexpress.ru
 DOMAIN-SUFFIX,agency-adv.ozon.ru
+DOMAIN-SUFFIX,akashi.vk-portal.net
 DOMAIN-SUFFIX,alt-ad.mail.ru
 DOMAIN-SUFFIX,amazon-adsystem.com
 DOMAIN-SUFFIX,amc.yandex.ru
 DOMAIN-SUFFIX,amplitude.com
 DOMAIN-SUFFIX,an.facebook.com
+DOMAIN-SUFFIX,an.mail.ru
 DOMAIN-SUFFIX,an.yandex.ru
 DOMAIN-SUFFIX,analytics-adv.ozon.ru
 DOMAIN-SUFFIX,analytics-sg.tiktok.com
@@ -95,6 +98,7 @@ DOMAIN-SUFFIX,appsflyer.com
 DOMAIN-SUFFIX,appsflyersdk.com
 DOMAIN-SUFFIX,appsgrowthpromo-pa.googleapis.com
 DOMAIN-SUFFIX,auction.unityads.unity3d.com
+DOMAIN-SUFFIX,b2.mail.ru
 DOMAIN-SUFFIX,baobab.market.yandex.ru
 DOMAIN-SUFFIX,banners-bt.wildberries.ru
 DOMAIN-SUFFIX,bidease.com
@@ -118,6 +122,7 @@ DOMAIN-SUFFIX,cnt.rambler.ru
 DOMAIN-SUFFIX,config.unityads.unity3d.com
 DOMAIN-SUFFIX,configv2.unityads.unity3d.com
 DOMAIN-SUFFIX,counter.yandex.ru
+DOMAIN-SUFFIX,counter.yadro.ru
 DOMAIN-SUFFIX,crashlytics.com
 DOMAIN-SUFFIX,crashlyticsreports-pa.googleapis.com
 DOMAIN-SUFFIX,cxhub.ru
@@ -212,6 +217,7 @@ DOMAIN-SUFFIX,pixel.facebook.com
 DOMAIN-SUFFIX,posthog.com
 DOMAIN-SUFFIX,publisher-config.unityads.unity3d.com
 DOMAIN-SUFFIX,quantummetric.com
+DOMAIN-SUFFIX,r0.mradx.net
 DOMAIN-SUFFIX,r.mail.ru
 DOMAIN-SUFFIX,r.mradx.net
 DOMAIN-SUFFIX,radar.imgsmail.ru
@@ -235,10 +241,12 @@ DOMAIN-SUFFIX,sentry.x5.ru
 DOMAIN-SUFFIX,serving-sys.ru
 DOMAIN-SUFFIX,sentry-mobile.avito.ru
 DOMAIN-SUFFIX,stats.avito.ru
+DOMAIN-SUFFIX,stats.dzen.ru
 DOMAIN-SUFFIX,stat.tildaapi.com
 DOMAIN-SUFFIX,supersentry.cdek.ru
 DOMAIN-SUFFIX,surveys.yandex.ru
 DOMAIN-SUFFIX,sync.otm-r.ru
+DOMAIN-SUFFIX,stats.vk-portal.net
 DOMAIN-SUFFIX,target.my.com
 DOMAIN-SUFFIX,target.vk.ru
 DOMAIN-SUFFIX,targetads.io
@@ -255,6 +263,7 @@ DOMAIN-SUFFIX,tracing.megamarket.tech
 DOMAIN-SUFFIX,tracker-api.my.com
 DOMAIN-SUFFIX,tracker.my.com
 DOMAIN-SUFFIX,tradplusad.com
+DOMAIN-SUFFIX,trk.mail.ru
 DOMAIN-SUFFIX,trk.pinterest.com
 DOMAIN-SUFFIX,uaas.yandex.ru
 DOMAIN-SUFFIX,us-click.aliexpress.com
@@ -271,6 +280,7 @@ DOMAIN-SUFFIX,webview.unityads.unity3d.com
 DOMAIN-SUFFIX,webvisor.com
 DOMAIN-SUFFIX,webvisor.org
 DOMAIN-SUFFIX,xp.apple.com
+DOMAIN-SUFFIX,xray.mail.ru
 DOMAIN-SUFFIX,yabs.yandex.ru
 DOMAIN-SUFFIX,yads.tech
 DOMAIN-SUFFIX,yandex-metrica.ru
