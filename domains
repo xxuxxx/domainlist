@@ -19,8 +19,7 @@ DOMAIN-SUFFIX,api.2ip.io
 DOMAIN-SUFFIX,api64.ipify.org
 DOMAIN-SUFFIX,api-gp.com
 DOMAIN-SUFFIX,api.ipify.org
-DOMAIN-SUFFIX,blablacar.com
-DOMAIN-SUFFIX,blablacar.ru
+DOMAIN-KEYWORD,blablacar
 DOMAIN-SUFFIX,bnbstatic.com
 DOMAIN-SUFFIX,bscdnweb.com
 DOMAIN-KEYWORD,busfor
@@ -39,7 +38,11 @@ DOMAIN-SUFFIX,crowdin.net
 DOMAIN-SUFFIX,checkip.amazonaws.com
 DOMAIN-SUFFIX,clientloop.space
 DOMAIN-KEYWORD,deepseek
-DOMAIN-SUFFIX,dodopizza.threads.im
+DOMAIN-KEYWORD,dodopizza
+DOMAIN-SUFFIX,dodobrands.io
+DOMAIN-SUFFIX,dodois.io
+DOMAIN-SUFFIX,dodois.com
+DOMAIN-SUFFIX,dodo.dev
 DOMAIN-KEYWORD,drivee
 DOMAIN-SUFFIX,ecosoft.group
 DOMAIN-SUFFIX,edadeal.io
@@ -51,11 +54,7 @@ DOMAIN-SUFFIX,flightradar24.com
 DOMAIN-SUFFIX,forter.com
 DOMAIN-SUFFIX,ghcr.io
 DOMAIN-SUFFIX,gillbus.com
-DOMAIN-SUFFIX,github.com
-DOMAIN-SUFFIX,githubapp.com
-DOMAIN-SUFFIX,githubassets.com
-DOMAIN-SUFFIX,githubcopilot.com
-DOMAIN-SUFFIX,githubusercontent.com
+DOMAIN-KEYWORD,github
 DOMAIN-SUFFIX,gmail.com
 DOMAIN-SUFFIX,google.com
 DOMAIN-SUFFIX,google.ru
@@ -86,10 +85,7 @@ DOMAIN-SUFFIX,poizonapp.com
 DOMAIN-SUFFIX,pool.ntp.org
 DOMAIN-SUFFIX,pushwoosh.com
 DOMAIN-SUFFIX,redd.it
-DOMAIN-SUFFIX,reddit.com
-DOMAIN-SUFFIX,redditmedia.com
-DOMAIN-SUFFIX,redditspace.com
-DOMAIN-SUFFIX,redditstatic.com
+DOMAIN-KEYWORD,reddit
 DOMAIN-SUFFIX,static1-sima-land.com
 DOMAIN-KEYWORD,steam
 DOMAIN-SUFFIX,taobao.com
