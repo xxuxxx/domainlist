@@ -217,6 +217,7 @@ DOMAIN-SUFFIX,r.mradx.net
 DOMAIN-SUFFIX,radar.imgsmail.ru
 DOMAIN-SUFFIX,rayjump.com
 DOMAIN-SUFFIX,relap.mail.ru
+DOMAIN-SUFFIX,reklama.mail.ru
 DOMAIN-SUFFIX,roistat.com
 DOMAIN-SUFFIX,rs.mail.ru
 DOMAIN-SUFFIX,rt.avito.ru
