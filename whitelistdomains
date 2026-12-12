@@ -18,6 +18,7 @@ DOMAIN-SUFFIX,2gis.ru
 DOMAIN-SUFFIX,2gis.tj
 DOMAIN-SUFFIX,2gis.ua
 DOMAIN-SUFFIX,2gis.uz
+DOMAIN-SUFFIX,2ip.io
 DOMAIN-SUFFIX,2ip.ru
 DOMAIN-SUFFIX,47news.ru
 DOMAIN-SUFFIX,4meeting.me
@@ -154,8 +155,10 @@ DOMAIN-SUFFIX,hematonix.ru
 DOMAIN-SUFFIX,hh.ru
 DOMAIN-SUFFIX,hrlink.ru
 DOMAIN-SUFFIX,i-ola.ru
+DOMAIN-SUFFIX,icanhazip.com
 DOMAIN-SUFFIX,ican-sinocare.ru
 DOMAIN-SUFFIX,idx5.ru
+DOMAIN-SUFFIX,ifconfig.co
 DOMAIN-SUFFIX,ifconfig.me
 DOMAIN-SUFFIX,imgsmail.ru
 DOMAIN-SUFFIX,inappstory.ru
@@ -163,6 +166,7 @@ DOMAIN-SUFFIX,investalfabank.com
 DOMAIN-SUFFIX,ip.sb
 DOMAIN-SUFFIX,ipapi.is
 DOMAIN-SUFFIX,ipify.org
+DOMAIN-SUFFIX,ipinfo.io
 DOMAIN-SUFFIX,iplocate.io
 DOMAIN-SUFFIX,irk.ru
 DOMAIN-SUFFIX,irkutsk.ru
@@ -542,3 +546,4 @@ DOMAIN-SUFFIX,zdrav10.ru
 DOMAIN-SUFFIX,zentotem.net
 DOMAIN-SUFFIX,zvuk-b2b.com
 DOMAIN-SUFFIX,zvuk.com
+DOMAIN-SUFFIX,whoer.net
