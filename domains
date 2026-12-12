@@ -44,6 +44,7 @@ DOMAIN-SUFFIX,byd3c3.com
 DOMAIN-SUFFIX,crowdin.net
 DOMAIN-SUFFIX,checkip.amazonaws.com
 DOMAIN-SUFFIX,clientloop.space
+DOMAIN-KEYWORD,deepseek
 DOMAIN-SUFFIX,dodopizza.threads.im
 DOMAIN-SUFFIX,drivee-a.com
 DOMAIN-SUFFIX,drivee.com
@@ -94,6 +95,7 @@ DOMAIN-SUFFIX,redditmedia.com
 DOMAIN-SUFFIX,redditspace.com
 DOMAIN-SUFFIX,redditstatic.com
 DOMAIN-SUFFIX,static1-sima-land.com
+DOMAIN-KEYWORD,steam
 DOMAIN-SUFFIX,taobao.com
 DOMAIN-SUFFIX,turingfraud.net
 DOMAIN-SUFFIX,ufileos.com
@@ -115,6 +117,8 @@ DOMAIN-SUFFIX,tencentgames.com
 DOMAIN-SUFFIX,intlgame.com
 DOMAIN-SUFFIX,qq.com
 DOMAIN-SUFFIX,yantp.net
+DOMAIN-SUFFIX,valvesoftware.com
+DOMAIN-SUFFIX,valve.net
 DOMAIN-SUFFIX,wikipedia.org
 DOMAIN-SUFFIX,wikimedia.org
 DOMAIN-SUFFIX,wiktionary.org
