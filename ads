@@ -152,7 +152,6 @@ DOMAIN-SUFFIX,googlesyndication.com
 DOMAIN-SUFFIX,googletagmanager.com
 DOMAIN-SUFFIX,googletagservices.com
 DOMAIN-SUFFIX,hb.xoalt.com
-DOMAIN-SUFFIX,highlight.wildberries.ru
 DOMAIN-SUFFIX,hookspf.com
 DOMAIN-SUFFIX,hotjar.com
 DOMAIN-SUFFIX,iadsdk.apple.com
@@ -167,7 +166,6 @@ DOMAIN-SUFFIX,log.dzen.ru
 DOMAIN-SUFFIX,log.pinterest.com
 DOMAIN-SUFFIX,log.strm.yandex.ru
 DOMAIN-SUFFIX,logeu.xiaoyi.com
-DOMAIN-SUFFIX,logovo.strm.yandex.ru
 DOMAIN-SUFFIX,m.mradx.net
 DOMAIN-SUFFIX,mads-serve.magnit.ru
 DOMAIN-SUFFIX,mads-track.magnit.ru
