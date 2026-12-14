@@ -277,7 +277,6 @@ DOMAIN-SUFFIX,tracker.my.com
 DOMAIN-SUFFIX,tradplusad.com
 DOMAIN-SUFFIX,trk.mail.ru
 DOMAIN-SUFFIX,trk.pinterest.com
-DOMAIN-SUFFIX,tugc.2gis.com
 DOMAIN-SUFFIX,uaas.yandex.ru
 DOMAIN-SUFFIX,us-click.aliexpress.com
 DOMAIN-SUFFIX,user-action-insight.api.2gis.ru
