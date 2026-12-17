@@ -41,6 +41,7 @@ DOMAIN-SUFFIX,adserver.unityads.unity3d.com
 DOMAIN-SUFFIX,adservice.google.com
 DOMAIN-SUFFIX,adsmoloco.com
 DOMAIN-SUFFIX,adstat.yandex.ru
+DOMAIN-SUFFIX,adsdk.yandex.ru
 DOMAIN-SUFFIX,adtago.s3.amazonaws.com
 DOMAIN-SUFFIX,adtrafficquality.google
 DOMAIN-SUFFIX,adv.ozon.ru
@@ -99,6 +100,7 @@ DOMAIN-SUFFIX,appsflyer.com
 DOMAIN-SUFFIX,appsflyersdk.com
 DOMAIN-SUFFIX,appsgrowthpromo-pa.googleapis.com
 DOMAIN-SUFFIX,auction.unityads.unity3d.com
+DOMAIN-SUFFIX,awaps.yandex.net
 DOMAIN-SUFFIX,b2.mail.ru
 DOMAIN-SUFFIX,banners-bt.wildberries.ru
 DOMAIN-SUFFIX,baobab.market.yandex.ru
@@ -174,6 +176,7 @@ DOMAIN-SUFFIX,marketing-info.wildberries.ru
 DOMAIN-SUFFIX,marketplace-sentry.wb.ru
 DOMAIN-SUFFIX,matomo-new.x5.ru
 DOMAIN-SUFFIX,matomo.x5.ru
+DOMAIN-SUFFIX,mc.yandex.com
 DOMAIN-SUFFIX,mc.yandex.ru
 DOMAIN-SUFFIX,media-adv.market.yandex.ru
 DOMAIN-SUFFIX,media-trend.mail.ru
@@ -267,6 +270,7 @@ DOMAIN-SUFFIX,tiktokpangle-cdn-us.com
 DOMAIN-SUFFIX,tiktokpangle.us
 DOMAIN-SUFFIX,tns-counter.ru
 DOMAIN-SUFFIX,top-fwz1.mail.ru
+DOMAIN-SUFFIX,top.mail.ru
 DOMAIN-SUFFIX,toponad.com
 DOMAIN-SUFFIX,trace-flow.ru
 DOMAIN-SUFFIX,tracing.megamarket.tech
