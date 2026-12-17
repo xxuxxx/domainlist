@@ -168,6 +168,7 @@ DOMAIN-SUFFIX,log.dzen.ru
 DOMAIN-SUFFIX,log.pinterest.com
 DOMAIN-SUFFIX,log.strm.yandex.ru
 DOMAIN-SUFFIX,logeu.xiaoyi.com
+DOMAIN-SUFFIX,log.tiktokv.com
 DOMAIN-SUFFIX,m.mradx.net
 DOMAIN-SUFFIX,mads-serve.magnit.ru
 DOMAIN-SUFFIX,mads-track.magnit.ru
@@ -195,6 +196,7 @@ DOMAIN-SUFFIX,mintegral.net
 DOMAIN-SUFFIX,mixpanel.com
 DOMAIN-SUFFIX,mobiletelemetry.ebay.com
 DOMAIN-SUFFIX,moloco.com
+DOMAIN-SUFFIX,mon.tiktokv.com
 DOMAIN-SUFFIX,mosspf.com
 DOMAIN-SUFFIX,mosspf.net
 DOMAIN-SUFFIX,mossru.com
