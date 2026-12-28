@@ -1,9 +1,5 @@
 #ChatGPT
-api.workos.com
-auth.workos.com
 cdn.auth0.com
-cdn.openaimerge.com
-cdn.workos.com
 chat.com
 chatgpt.com
 chatgpt.livekit.cloud
@@ -26,6 +22,12 @@ openaicomproductionae4b.blob.core.windows.net
 production-openaicom-storage.azureedge.net
 turn.livekit.cloud
 webpubsub.azure.com
+openaimerge.com
+openaifoundation.org
+searchgpt.com
+workos.com
+workoscdn.com
+workos.imgix.net
 
 #TikTok
 bytedapm.com
@@ -150,7 +152,9 @@ wl.co
 
 #Other
 4pda.to
+4pda.ws
 anydesk.com
 habr.com
+habrastorage.org
 ntc.party
 nvidia.com
